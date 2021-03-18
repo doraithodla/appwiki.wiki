@@ -1,1 +1,1 @@
-* [https://collegedunia.com/qna?page=375 | College Dunia]
+*  (College Dunia) [https://collegedunia.com/qna?page=375]
